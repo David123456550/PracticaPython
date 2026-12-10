@@ -3,114 +3,114 @@
 Base de datos: GREEN HOUSE
 1. Tabla: categorias
    
-Campo	Tipo de dato	Clave
+   Campo	Tipo de dato	Clave
 
-id_categoria	INT AUTO_INCREMENT	PK
+   id_categoria	INT AUTO_INCREMENT	PK
 
-nombre	VARCHAR(60)	
+   nombre	VARCHAR(60)	
 
-descripcion	VARCHAR(255)	
+   descripcion	VARCHAR(255)	
 
-activo	BOOLEAN	
+   activo	BOOLEAN	
 
 
 2. Tabla: proveedores
    
 Campo	Tipo de dato	Clave
 
-id_proveedor	INT AUTO_INCREMENT	PK
+   id_proveedor	INT AUTO_INCREMENT	PK
 
-nombre	VARCHAR(100)	
+   nombre	VARCHAR(100)	
 
-cif	VARCHAR(20)	UNIQUE
+   cif	VARCHAR(20)	UNIQUE
 
-telefono	VARCHAR(15)	
+   telefono	VARCHAR(15)	
 
-email	VARCHAR(100)	
+   email	VARCHAR(100)	
 
-direccion	VARCHAR(150)	
+   direccion	VARCHAR(150)	
 
-ciudad	VARCHAR(60)	
+   ciudad	VARCHAR(60)	
 
-activo	BOOLEAN	
+   activo	BOOLEAN	
 
 3. Tabla: productos
    
 Campo	Tipo de dato	Clave
 
-id_producto	INT AUTO_INCREMENT	PK
+   id_producto	INT AUTO_INCREMENT	PK
 
-nombre	VARCHAR(100)	
+   nombre	VARCHAR(100)	
 
-descripcion	VARCHAR(255)	
+   descripcion	VARCHAR(255)	
 
-precio	DECIMAL(10,2)	
+   precio	DECIMAL(10,2)	
 
-stock	INT	
+   stock	INT	
 
-stock_minimo	INT	
+   stock_minimo	INT	
 
-id_categoria	INT	FK
+   id_categoria	INT	FK
 
-id_proveedor	INT	FK
+   id_proveedor	INT	FK
 
-fecha_alta	DATE	
+   fecha_alta	DATE	
 
-activo	BOOLEAN	
+   activo	BOOLEAN	
 
 4. Tabla: clientes
    
 Campo	Tipo de dato	Clave
 
-id_cliente	INT AUTO_INCREMENT	PK
+   id_cliente	INT AUTO_INCREMENT	PK
 
-nombre	VARCHAR(60)	
+   nombre	VARCHAR(60)	
 
-apellidos	VARCHAR(100)	
+   apellidos	VARCHAR(100)	
 
-telefono	VARCHAR(15)	
+   telefono	VARCHAR(15)	
 
-email	VARCHAR(100)	
+   email	VARCHAR(100)	
 
-direccion	VARCHAR(150)	
+   direccion	VARCHAR(150)	
 
-ciudad	VARCHAR(60)	
+   ciudad	VARCHAR(60)	
 
-fecha_registro	DATE	
+   fecha_registro	DATE	
 
 
 5. Tabla: ventas
     
 Campo	Tipo de dato	Clave
 
-id_venta	INT AUTO_INCREMENT	PK
+   id_venta	INT AUTO_INCREMENT	PK
 
-fecha	DATETIME	
+   fecha	DATETIME	
 
-id_cliente	INT	FK
+   id_cliente	INT	FK
 
-metodo_pago	VARCHAR(30)	
+   metodo_pago	VARCHAR(30)	
 
-estado	VARCHAR(20)	
+   estado	VARCHAR(20)	
 
-total	DECIMAL(10,2)	
+   total	DECIMAL(10,2)	
 
 
 6. Tabla: detalle_venta
     
 Campo	Tipo de dato	Clave
 
-id_detalle	INT AUTO_INCREMENT	PK
+   id_detalle	INT AUTO_INCREMENT	PK
 
-id_venta	INT	FK
+   id_venta	INT	FK
 
-id_producto	INT	FK
+   id_producto	INT	FK
 
-cantidad	INT	
+   cantidad	INT	
 
-precio_unitario	DECIMAL(10,2)	
+   precio_unitario	DECIMAL(10,2)	
 
-subtotal	DECIMAL(10,2)	Calculado
+   subtotal	DECIMAL(10,2)	Calculado
 
 
 Resumen de las relaciones
