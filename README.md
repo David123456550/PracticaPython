@@ -13,7 +13,8 @@ descripcion	VARCHAR(255)
 
 activo	BOOLEAN	
 
-3. Tabla: proveedores
+
+2. Tabla: proveedores
    
 Campo	Tipo de dato	Clave
 
@@ -33,7 +34,7 @@ ciudad	VARCHAR(60)
 
 activo	BOOLEAN	
 
-5. Tabla: productos
+3. Tabla: productos
    
 Campo	Tipo de dato	Clave
 
@@ -57,7 +58,7 @@ fecha_alta	DATE
 
 activo	BOOLEAN	
 
-7. Tabla: clientes
+4. Tabla: clientes
    
 Campo	Tipo de dato	Clave
 
@@ -78,7 +79,7 @@ ciudad	VARCHAR(60)
 fecha_registro	DATE	
 
 
-9. Tabla: ventas
+5. Tabla: ventas
     
 Campo	Tipo de dato	Clave
 
@@ -95,7 +96,7 @@ estado	VARCHAR(20)
 total	DECIMAL(10,2)	
 
 
-11. Tabla: detalle_venta
+6. Tabla: detalle_venta
     
 Campo	Tipo de dato	Clave
 
