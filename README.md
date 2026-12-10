@@ -4,62 +4,111 @@ Base de datos: GREEN HOUSE
 1. Tabla: categorias
    
 Campo	Tipo de dato	Clave
+
 id_categoria	INT AUTO_INCREMENT	PK
+
 nombre	VARCHAR(60)	
+
 descripcion	VARCHAR(255)	
+
 activo	BOOLEAN	
 
 3. Tabla: proveedores
+   
 Campo	Tipo de dato	Clave
+
 id_proveedor	INT AUTO_INCREMENT	PK
+
 nombre	VARCHAR(100)	
+
 cif	VARCHAR(20)	UNIQUE
+
 telefono	VARCHAR(15)	
+
 email	VARCHAR(100)	
+
 direccion	VARCHAR(150)	
+
 ciudad	VARCHAR(60)	
+
 activo	BOOLEAN	
 
-4. Tabla: productos
+5. Tabla: productos
+   
 Campo	Tipo de dato	Clave
+
 id_producto	INT AUTO_INCREMENT	PK
+
 nombre	VARCHAR(100)	
+
 descripcion	VARCHAR(255)	
+
 precio	DECIMAL(10,2)	
+
 stock	INT	
+
 stock_minimo	INT	
+
 id_categoria	INT	FK
+
 id_proveedor	INT	FK
+
 fecha_alta	DATE	
+
 activo	BOOLEAN	
 
-5. Tabla: clientes
+7. Tabla: clientes
+   
 Campo	Tipo de dato	Clave
+
 id_cliente	INT AUTO_INCREMENT	PK
+
 nombre	VARCHAR(60)	
+
 apellidos	VARCHAR(100)	
+
 telefono	VARCHAR(15)	
+
 email	VARCHAR(100)	
+
 direccion	VARCHAR(150)	
+
 ciudad	VARCHAR(60)	
+
 fecha_registro	DATE	
 
-6. Tabla: ventas
+
+9. Tabla: ventas
+    
 Campo	Tipo de dato	Clave
+
 id_venta	INT AUTO_INCREMENT	PK
+
 fecha	DATETIME	
+
 id_cliente	INT	FK
+
 metodo_pago	VARCHAR(30)	
+
 estado	VARCHAR(20)	
+
 total	DECIMAL(10,2)	
 
-7. Tabla: detalle_venta
+
+11. Tabla: detalle_venta
+    
 Campo	Tipo de dato	Clave
+
 id_detalle	INT AUTO_INCREMENT	PK
+
 id_venta	INT	FK
+
 id_producto	INT	FK
+
 cantidad	INT	
+
 precio_unitario	DECIMAL(10,2)	
+
 subtotal	DECIMAL(10,2)	Calculado
 
 
